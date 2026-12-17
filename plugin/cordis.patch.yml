@@ -1,0 +1,3 @@
+- insert:
+    - id: '@dsh-local/antigravity-page:view'
+      name: '@dsh-local/antigravity-page'
